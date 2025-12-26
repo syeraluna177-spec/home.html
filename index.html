@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Diri</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        header h2 {
+            color: #2563eb;
+            font-size: 20px;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* PROFILE CARD */
+        .card {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .profile h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .profile h3 {
+            font-size: 16px;
+            color: #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .profile p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #555;
+            max-width: 650px;
+            margin: 0 auto 30px;
+        }
+
+        /* SECTION */
+        .section {
+            margin-top: 30px;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2563eb;
+            padding-left: 12px;
+        }
+
+        .section ul {
+            list-style: none;
+        }
+
+        .section ul li {
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* SKILL */
+        .skill {
+            margin-bottom: 15px;
+        }
+
+        .skill span {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .bar {
+            background-color: #e5e7eb;
+            border-radius: 6px;
+            overflow: hidden;
+            margin-top: 6px;
+        }
+
+        .bar div {
+            height: 10px;
+            background-color: #2563eb;
+        }
+
+        /* CONTACT */
+        .contact a {
+            display: inline-block;
+            margin: 8px 8px 0 0;
+            padding: 10px 20px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .contact a:hover {
+            background-color: #1e40af;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>My Profile</h2>
+</header>
+
+<div class="container">
+    <div class="card">
+        <div class="profile">
+            <img src="foto.jpg" alt="Foto Profil">
+            <h1>Nama Lengkap</h1>
+            <h3>Pelajar / Mahasiswa / Web Beginner</h3>
+            <p>
+                Saya adalah individu yang tertarik pada dunia teknologi dan desain web.
+                Saat ini saya fokus mempelajari HTML dan CSS untuk membangun website
+                yang sederhana, rapi, dan mudah digunakan.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Data Diri</h2>
+            <ul>
+                <li><b>Nama :</b> Nama Lengkap</li>
+                <li><b>Tempat, Tanggal Lahir :</b> Kota, 01 Januari 2000</li>
+                <li><b>Alamat :</b> Indonesia</li>
+                <li><b>Status :</b> Pelajar / Mahasiswa</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Pendidikan</h2>
+            <ul>
+                <li>SD Negeri …</li>
+                <li>SMP Negeri …</li>
+                <li>SMA / SMK / Universitas …</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Keahlian</h2>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="bar"><div style="width: 80%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="bar"><div style="width: 70%;"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Desain Web</span>
+                <div class="bar"><div style="width: 65%;"></div></div>
+            </div>
+        </div>
+
+        <div class="section contact">
+            <h2>Kontak</h2>
+            <a href="https://wa.me/628xxxxxxxxxx">WhatsApp</a>
+            <a href="https://instagram.com/username">Instagram</a>
+            <a href="mailto:email@gmail.com">Email</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 • Website Data Diri
+</footer>
+
+</body>
+</html>
